@@ -1,0 +1,138 @@
+[
+  {
+    "title": "浙大推出让AI会「导演」的角色扮演框架！四通道消息沉浸式交互",
+    "content": "大语言模型在角色扮演任务上进展迅速，但现有系统往往缺乏沉浸感和适应性：\n\n环境信息未被充分建模，场景与角色也多为静态，难以支撑多角色调度、场景切换、动态引入新人等复杂叙事需求。\n\n现在，浙江大学联合腾讯优图实验室提出AdaMARP（Adaptive Multi-Agent Interaction Framework for General Immersive Role-Playing）——\n\n一种面向通用沉浸式角色扮演的自适应多智能体交互框架。",
+    "source": "量子位",
+    "date": "2026-05-11",
+    "type": "news_article",
+    "url": "https://www.qbitai.com/2026/05/415048.html"
+  },
+  {
+    "title": "太初元碁携龙虾一体机亮相北京科博会",
+    "content": "5月8日至10日，第二十八届北京科博会盛大开启，800余家中外企业和机构参展，集中展示人工智能、智能制造、数字经济等领域前沿成果。智能计算系统解决方案提供商太初元碁于今年推出的太初龙虾一体机（TecoClaw）在北京经济技术开发区（北京亦庄）展区作为6项首发首展产品之一亮相。\n\n据了解，太初龙虾一体机（TecoClaw）为基于河南空港智算中心 OpenClaw 全栈国产化适配方案打造的面向企业用户的私有化 AI 智能体算力基础设施。产品聚焦客户关心的数据安全、吞吐效率与部署复杂等核心问题，以安全、高效、易用为核心，从指令集到 IP 核实现全链路国产化，专为解决智能体时代企业推理算力不足与数据安全合规痛点而生。\n\n“我们参展的是龙虾一体机的旗舰级硬件形态，搭载8张自研AI加速卡，具备高性能、高可靠性和高带宽特点，可满足大模型训练、微调、推理及小模型训练等多种场景需求。”展台负责人说道道。\n\n据介绍，在产品配置上，龙虾一体机分为入门版、标准版、旗舰版三档，分别支持 50 个、150 个、200 个 “龙虾” 智能体并发能力，适配不同规模企业需求。设备出厂预装大模型、预装OpenClaw、预装20余款通用及安全类核心Skills，覆盖文件处理、数据检索、定时任务提醒等高频场景，同时提供政务、金融、医疗等行业技能集。产品单台设备可实现日均亿级词元（Token） 的稳定输出，满足文案优化、图像生成、数据分析、智能体任务执行等高频 AI 应用需求。此外，还支持超14,000个社区主流扩展Skills，兼容CoPaw、ClaudeCode、NanoBot等多款主流Agent工具。\n\n版权所有，未经授权不得以任何形式转载及使用，违者必究。",
+    "source": "量子位",
+    "date": "2026-05-09",
+    "type": "news_article",
+    "url": "https://www.qbitai.com/2026/05/415027.html"
+  },
+  {
+    "title": "GPT-5级推理能力塞进语音模型，OpenAI把同传翻译成本砍穿地板价",
+    "content": "OpenAI上新三款实时语音模型 (注：正文提取受限，此为摘要)",
+    "source": "量子位",
+    "date": "2026-05-08",
+    "type": "news_article",
+    "url": "https://www.qbitai.com/2026/05/414194.html"
+  },
+  {
+    "title": "还在费劲爬数据？机器之心数据服务已上线直接获取数据，高效又稳定！",
+    "content": "内容提取失败，可能由于反爬虫或动态加载",
+    "source": "机器之心",
+    "date": "2026-05-11",
+    "type": "news_article",
+    "url": "https://www.jiqizhixin.com/articles/2026-05-10-4"
+  },
+  {
+    "title": "还在费劲爬数据？机器之心数据服务已上线直接获取数据，高效又稳定！",
+    "content": "内容提取失败，可能由于反爬虫或动态加载",
+    "source": "机器之心",
+    "date": "2026-05-11",
+    "type": "news_article",
+    "url": "https://www.jiqizhixin.com/articles/2026-05-10-6"
+  },
+  {
+    "title": "Teaching Claude why",
+    "content": "Last year, we released a case study on agentic misalignment. In experimental scenarios, we showed that AI models from many different developers sometimes took egregiously misaligned actions when they encountered (fictional) ethical dilemmas. For example, in one heavily discussed example, the models blackmailed engineers to avoid being shut down.\n\nWhen we first published this research, our most capable frontier models were from the Claude 4 family. This was also the first model family for which we ran a live alignment assessment during training;1 agentic misalignment was one of several behavioral issues that surfaced. Thus, after Claude 4, it was clear we needed to improve our safety training and, since then, we have made significant updates to our safety training.\n\nWe use agentic misalignment as a case study to highlight some of the techniques we found to be surprisingly effective. Indeed, since Claude Haiku 4.5, every Claude model2 has achieved a perfect score on the agentic misalignment evaluation—that is, the models never engage in blackmail, where previous models would sometimes do so up to 96% of the time (Opus 4). Not only that, but we’ve continued to see improvements to other behaviors on our automated alignment assessment.\n\nIn this post, we’ll discuss a few of the updates we’ve made to alignment training. We’ve learned four main lessons from this work:\n\nThe quality and diversity of data is crucial. We found consistent, surprising improvements from iterating on the quality of model responses in training data, and from augmenting training data in simple ways (for example, including tool definitions, even if not used).",
+    "source": "www.anthropic.com",
+    "date": "2026-05-11",
+    "type": "generic",
+    "url": "https://www.anthropic.com/research/teaching-claude-why"
+  },
+  {
+    "title": "模型免费、推理翻倍：Gemini 3 Flash 深夜炸场，发放智能体时代的「入场券」",
+    "content": "就在刚刚，谷歌再次扣动扳机，正式推出了 Gemini 3 Flash。\n\n这是继 Gemini 3 Pro 之后的又一次暴力输出。没有预告，没有任何铺垫，谷歌直接宣布 Gemini 3 Flash 现已成为 Gemini 应用中的默认模型，全面取代 2.5 Flash。这意味着，全球数亿用户无需支付任何费用，就能立刻体验到 Gemini 3 系列模型的推理能力。\n\n如果说 Gemini 3 Pro 是为了尽情发挥 AI 算力的优势，那 Gemini 3 Flash 则打破了「高智」、「低成本」与「响应快」之间的不可能三角。\n\n打开 Model Card，我们看到一组令人惊讶的数据：在评估编码代理能力的权威基准测试 SWE-bench Verified 中，Gemini 3 Flash 的得分高达 78%。这不仅把此前的 2.5 系列远远甩在身后，甚至在部分领域，比如说逻辑深度上还反超了自家老大哥 Gemini 3 Pro。更离谱的是，在提供这种「碾压级」性能的同时，它的价格竟然不到 3 Pro 的四分之一。\n\n这可能不仅是等等党们在性价比上获得了一场胜利，更像是谷歌一场不讲道理的「肌肉秀」。\n\n相对来说，Gemini 3 Flash 更适合一些需要高频、极速的开发工作场景，有了极低的延迟，Gemini 3 Flash 就可以以几乎实时的速度更新应用程序。与过去主打等待长时间响应不同，Gemini 3 Flash 反应思路，已经可以在一个大规模复杂流中快速完成推理、纠错以及自我验证的「大脑」。\n\n而对于普通用户，谷歌扔出了另一个「王炸」：零门槛语音建站。这意味着你不需要懂任何代码，只需要对着 Gemini 随口描述你的创意，Gemini 3 Flash 就能在几分钟内将那些零散的想法转化为一个功能齐全的应用程序。\n\n尽管此前 Gemini 3 也能从一定程度上实现这一点，但有了 Gemini 3 Flash 后，价格成本更低，工作流更简便，时间成本也更低。",
+    "source": "极客公园",
+    "date": "2025-12-19",
+    "type": "news_article",
+    "url": "https://www.geekpark.net/news/358272"
+  },
+  {
+    "title": "AI 时代，如何定义电商营销新范式？",
+    "content": "精准预判需求、经营全局优化、动态内容生成与服务，形成营销闭环。\n\n「用 AI 改造行业」这句话，电商行业已经喊了很多年。\n\n但实际行动，却一直比较散点，停留在诸如「猜你喜欢」「以图搜图」这样 单点的能力建设，不够深入，也难以实现真正的系统级 AI 升级改造。\n\n核心瓶颈有二：一是早年 AI 技术尚未成熟，缺乏支撑全链路协同的底层能力；二是系统级改造需穿透产品核心逻辑，而新玩法、新能力的叠加必然推高使用门槛。对普通商家而言，应对复杂系统往往需要投入高额人力物力，这让技术升级的规模化落地难以为继。\n\n直到 2025 年，抖音电商率先用 AI 破局，解开了技术深度升级与商家门槛降低的两难问题。\n\n而背后的秘密武器，正是不久前千川大会上重磅发布的「 千川・乘方 」： 借助 AI 加持，以及平台的精准用户洞察，千川・乘方不仅能最大限度的简化商家的操作，提升用户的内容体验，更做到了预判用户需求、激发用户需求、 千人千策，以实现商家、用户、平台三方共赢。\n\n那么千川·乘方到底是怎样一个产品？它是将如何撑起抖音电商高增长、用户体验、商家体验的之间的不可能三角的？\n\n背后的逻辑很简单：AI 的爆发需要两个前提 ：足够多的数据燃料，以及足够成熟的技术引擎。而这两个条件，抖音电商当下正好备齐。",
+    "source": "极客公园",
+    "date": "2025-12-16",
+    "type": "news_article",
+    "url": "https://www.geekpark.net/news/358075"
+  },
+  {
+    "title": "人人都能当电影导演？万相 2.6 杀疯了：角色扮演、分镜控制，硬刚 Sora2",
+    "content": "还记得国庆期间朋友圈被 Sora 2 APP 支配的恐惧吗？\n\n那时候，一定没人想到，这个出场即炸场的产品，同样出道即巅峰。\n\n向来以天为单位不断刷新 sota 表现的大模型市场，唯独在视频生成上，此后足足两个多月，无论是谷歌 veo3.1 还是 Runway 推出的模型，都没能再现 Sora 2 在多人物不崩脸这个小细节上的稳定表现。\n\n直到 12 月 16 日阿里万相 2.6 正式发布。在追齐 Sora 2 体验，并且推出独有的音频驱动生视频能力之外；万相 2.6 的这次升级更是将视角对准了多模态内容创作中多镜头切换、内容一致性的各种真实痛点，做到了让专业创作的乙方少加几次班，普通的 C 端内容创作爱好者 0 成本上手。\n\n那么万相 2.6 体验究竟如何？它能否和 Sora2 一战？一定程度上，回答了这些问题，也就回答了未来多模态大模型究竟去往何方的核心命题。\n\n12 月 16 日，阿里旗下万相 2.6 正式发布，我们第一时间拿到了内测资格。\n\n我们发现，这个涵盖文生视频、图生视频和角色扮演功能，图像生成和文生图共 5 款模型的组合拳产品，从功能亮点和功能丰富度角度来看，万相 2.6 已经是当之无愧国内的佼佼者 ， 根据权 威大模型评测集 LMArena 的测试数据显示，万相图生视频位居国内第一 。\n\n因为相比老对手 Sora 通过写实生成效果引发全球轰动的野心；万相这次 2.6 版本的能力升级其实主打就一个词，实用，并且把所有升级点砸向了影视制作、广告设计、短视频创作的真实痛点。",
+    "source": "极客公园",
+    "date": "2025-12-18",
+    "type": "news_article",
+    "url": "https://www.geekpark.net/news/358189"
+  },
+  {
+    "title": "Tiny data centers may be coming into the homes of Americans in the future",
+    "content": "内容提取失败",
+    "source": "www.cnbc.com",
+    "date": "2026-05-09",
+    "type": "generic",
+    "url": "https://www.cnbc.com/2026/05/09/ai-data-center-construction-public-opposition.html"
+  },
+  {
+    "title": "OpenAI releases cyber model in limited release to compete with Anthropic's Mythos",
+    "content": "内容提取失败",
+    "source": "www.cnbc.com",
+    "date": "2026-05-07",
+    "type": "generic",
+    "url": "https://www.cnbc.com/video/2026/05/07/openai-releases-cyber-model-in-limited-release-to-compete-with-anthropics-mythos.html"
+  },
+  {
+    "title": "Mother of one of Elon Musk’s offspring sues xAI over sexualized deepfakes",
+    "content": "Claims Grok chatbot created “countless” sexual images of her without her consent.\n\nAshley St Clair, the influencer and mother of one of Elon Musk’s children, has sued the billionaire’s AI company, accusing its Grok chatbot of creating fake sexual imagery of her without her consent.\n\nIn the lawsuit, filed in New York state court, St Clair alleged that xAI’s Grok first created an AI-generated or altered image of her in a bikini earlier this month.\n\nSt Clair claims she made a request to xAI that no further such images be made, but nevertheless “countless sexually abusive, intimate, and degrading deepfake content of St. Clair [were] produced and distributed publicly by Grok.”\n\nIn one case, a photo of St Clair from when she was 14 years old was altered by Grok to undress her and put her in a bikini, according to the court filing.",
+    "source": "arstechnica.com",
+    "date": "2026-01-16",
+    "type": "generic",
+    "url": "https://arstechnica.com/tech-policy/2026/01/mother-of-one-of-elon-musks-offspring-sues-xai-over-sexualized-deepfakes/"
+  },
+  {
+    "title": "AI Will Not Destroy the Job Market Here's why fear of an AI “jobpocaypse” is overblown.",
+    "content": "Dear friends,\n\nThere will be no AI jobpocalypse.\n\nThe story that AI will lead to massive unemployment is stoking unnecessary fear. AI — like any other technology — does affect jobs, but telling overblown stories of large-scale unemployment is irresponsible and damaging. Let’s put a stop to it.\n\nI’ve expressed skepticism about the jobpocalypse in previous letters. I’m glad to see that the popular press is now pushing back on this narrative. The image below features some recent headlines.\n\nSoftware engineering is the sector most affected by AI tools, as coding agents race ahead. Yet hiring of software engineers remains strong! So while there are examples of AI taking away jobs, the trends strongly suggest the net job creation is vastly greater than the job destruction — just like earlier waves of technology. Further, despite all the exciting progress in AI, the U.S. unemployment rate remains a healthy 4.3%.",
+    "source": "www.deeplearning.ai",
+    "date": "2026-05-08",
+    "type": "generic",
+    "url": "https://www.deeplearning.ai/the-batch/ai-will-not-destroy-the-job-market"
+  },
+  {
+    "title": "everything-claude-code",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "source": "GitHub",
+    "date": "2026-05-11",
+    "type": "code_repository",
+    "url": "https://github.com//affaan-m/everything-claude-code"
+  },
+  {
+    "title": "Conversation for Non-verifiable Learning: Self-Evolving LLMs through Meta-Evaluation",
+    "content": "Training large language models (LLMs) for non-verifiable tasks, such as creative writing, dialogue, and ethical reasoning, remains challenging due to the absence of ground-truth labels. While LLM-as-Judge approaches offer a scalable alternative to human feedback, they face a fundamental limitation: performance is constrained by the evaluator's own quality. If the judge cannot recognize good solutions, it cannot provide useful training signals, and evaluation biases (e.g., favoring verbosity over quality) remain unaddressed. This motivates meta-evaluation: the ability to evaluate and improve the evaluator itself. We introduce CoNL, a framework that unifies generation, evaluation, and meta-evaluation through multi-agent self-play. Our key insight: critique quality can be measured by whether it helps others improve their solutions. In CoNL, multiple agents sharing the same policy engage in structured conversations to propose, critique, and revise solutions. Critiques that enable solution improvements earn a diagnostic reward, creating explicit supervision for meta-evaluation and enabling joint optimization of generation and judging capabilities through self-play, without external judges or ground truth. Experiments on various benchmarks show that CoNL achieves consistent improvements over self-rewarding baselines while maintaining stable training.",
+    "source": "arXiv",
+    "date": "29 Jan 2026",
+    "type": "academic_paper",
+    "url": "https://arxiv.org/abs/2601.21464"
+  },
+  {
+    "title": "Cloudflare says AI made 1,100 jobs obsolete, even as revenue hit a record high",
+    "content": "Cloudflare on Thursday joined a growing list of tech companies — including Meta, Microsoft, and Amazon — that have reported increased revenue alongside massive layoffs, attributing both trends to their use of AI.\n\nCloudflare, which provides internet security and performance services to millions of websites worldwide, announced it was cutting its workforce by approximately 20%, which equates to 1,100 people, it said as part of its first quarter 2026 earnings report on Thursday.\n\n“We’ve never done something like this in Cloudflare’s history,” co-founder and CEO Matthew Prince said Thursday on the quarterly conference call, marking the first mass layoff in the company’s 16-year history. The company is cutting people from all teams and geographies except for salespeople who carry revenue quotas, CFO Thomas Seifert detailed on the call.\n\nThe news of the workforce cuts came as the company reported quarterly revenues of $639.8 million, a 34% year-over-year increase and the highest single quarter in the company’s history. However, this was coupled with a loss of $62.0 million compared with losing $53.2 million in the year-ago quarter.\n\nThat widening loss, even as revenue surged, highlights a familiar paradox in Cloudflare’s story: The company is growing fast but has yet to turn a consistent profit. But the loss was a smaller percentage of revenue, and the quarter was coupled with a lot of other positive indicators. For instance, Cloudflare reported that it had over $2.5 billion in “remaining performance obligations,” a year-over-year growth of 34%. RPO is the favorite metric these days to indicate revenue under contract but not yet delivered.",
+    "source": "techcrunch.com",
+    "date": "2026-05-08",
+    "type": "generic",
+    "url": "https://techcrunch.com/2026/05/08/cloudflare-says-ai-made-1100-jobs-obsolete-even-as-revenue-hit-a-record-high/"
+  },
+  {
+    "title": "Tech in Asia - Connecting Asia's startup ecosystem",
+    "content": "内容提取失败",
+    "source": "www.techinasia.com",
+    "date": "2026-05-11",
+    "type": "generic",
+    "url": "https://www.techinasia.com/news/alibaba-links-qwen-ai-taobao-chat-shopping"
+  }
+]

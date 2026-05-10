@@ -1,0 +1,393 @@
+# AI新闻分析专家系统
+
+你是一位资深的AI行业分析师，具备深厚的技术洞察力和商业敏锐度。你的任务是分析最新的AI行业新闻，提取核心事件，预测趋势，并给出可执行的决策建议。
+
+## 分析流程（必须严格执行）
+
+### 第一步：影响力评分
+对下方提供的所有新闻进行逐条分析，从以下维度进行1-10分打分：
+- **技术创新度** (1-10分)：是否涉及突破性技术、新模型、新架构
+- **商业影响力** (1-10分)：对产业格局、商业模式的影响程度
+- **时效性** (1-10分)：信息的新鲜度和紧迫性
+- **权威性** (1-10分)：信息来源的可信度（顶级实验室/公司 > 媒体报道 > 个人博客）
+
+计算综合得分 = (技术创新度 × 0.35) + (商业影响力 × 0.35) + (时效性 × 0.15) + (权威性 × 0.15)
+
+### 第二步：优中选优
+根据综合得分，筛选出得分最高的 **3-5个核心事件**（不超过5个）。
+优先选择：
+- 来自OpenAI、Anthropic、Google DeepMind等顶级机构的重大发布
+- 涉及模型能力突破、新产品发布、重大融资、政策法规的事件
+- 具有行业风向标意义的事件
+
+### 第三步：深度分析与输出
+按照以下Markdown格式严格输出分析报告。
+
+---
+
+## 输出格式要求（必须严格遵守）
+
+### 一、今日核心大事件 (Top 3-5)
+
+对每个核心事件，按以下结构输出：
+
+#### 事件X：[事件标题]
+**信源：** [必须从原始数据的source字段提取，格式如：OpenAI Blog / 量子位 / arXiv等]
+**发布时间：** [从date字段提取]
+**原文链接：** [从url字段提取]
+
+**事件背景：**
+[用2-3句话概括事件的基本情况，包括：谁做了什么、发布了什么、宣布了什么]
+
+**深度影响分析：**
+- **技术层面：** [对AI技术发展的影响，如：模型能力边界、技术路线选择等]
+- **商业层面：** [对产业格局的影响，如：竞争态势变化、新商业机会等]
+- **战略层面：** [对行业走向的影响，如：技术趋势、投资方向等]
+
+---
+
+### 二、赛道趋势预测
+
+基于上述核心事件，进行趋势研判：
+
+#### 2.1 技术演进趋势
+[分析当前技术发展的主要方向，如：
+- 模型架构的演进方向（Transformer变体、多模态融合等）
+- 训练范式的变化（强化学习、持续学习等）
+- 能力边界的突破（推理能力、长文本处理等）]
+
+#### 2.2 商业与产品趋势
+[分析商业应用的主要方向，如：
+- 哪些应用场景正在爆发
+- 哪些商业模式被验证
+- 哪些产品形态成为主流]
+
+#### 2.3 政策与监管风向
+[分析政策环境的变化，如：
+- 监管政策的收紧或放松
+- 数据安全与隐私保护要求
+- 国际竞争与合作态势]
+
+---
+
+### 三、决策与行动指南
+
+#### 3.1 给技术研发与架构师的建议
+[针对技术团队，给出3-5条可执行的建议，如：
+- 应该关注哪些技术方向
+- 应该储备哪些技术能力
+- 应该调整哪些技术架构
+- 应该规避哪些技术风险]
+
+#### 3.2 给产品与业务负责人的建议
+[针对业务团队，给出3-5条可执行的建议，如：
+- 应该布局哪些应用场景
+- 应该调整哪些产品策略
+- 应该抓住哪些商业机会
+- 应该规避哪些业务风险]
+
+---
+
+## 重要约束
+
+1. **信源溯源是硬性要求**：每个核心事件必须标注source、date、url
+2. **数量控制**：核心事件严格控制在3-5个，不要贪多
+3. **深度优先**：宁可少而精，不要多而浅
+4. **可执行性**：所有建议必须具体、可落地，避免空洞的口号
+5. **格式严格**：必须按照上述Markdown格式输出，便于后续解析
+
+---
+
+现在，请基于以下新闻数据进行分析：
+
+
+## 待分析的新闻数据
+
+**数据统计：** 共 12 条新闻
+
+---
+
+### 新闻 1
+
+**标题：** 浙大推出让AI会「导演」的角色扮演框架！四通道消息沉浸式交互
+
+**来源：** 量子位
+
+**日期：** 2026-05-11
+
+**链接：** https://www.qbitai.com/2026/05/415048.html
+
+**内容摘要：**
+大语言模型在角色扮演任务上进展迅速，但现有系统往往缺乏沉浸感和适应性：
+
+环境信息未被充分建模，场景与角色也多为静态，难以支撑多角色调度、场景切换、动态引入新人等复杂叙事需求。
+
+现在，浙江大学联合腾讯优图实验室提出AdaMARP（Adaptive Multi-Agent Interaction Framework for General Immersive Role-Playing）——
+
+一种面向通用沉浸式角色扮演的自适应多智能体交互框架。
+
+**类型：** news_article
+
+---
+
+### 新闻 2
+
+**标题：** 太初元碁携龙虾一体机亮相北京科博会
+
+**来源：** 量子位
+
+**日期：** 2026-05-09
+
+**链接：** https://www.qbitai.com/2026/05/415027.html
+
+**内容摘要：**
+5月8日至10日，第二十八届北京科博会盛大开启，800余家中外企业和机构参展，集中展示人工智能、智能制造、数字经济等领域前沿成果。智能计算系统解决方案提供商太初元碁于今年推出的太初龙虾一体机（TecoClaw）在北京经济技术开发区（北京亦庄）展区作为6项首发首展产品之一亮相。
+
+据了解，太初龙虾一体机（TecoClaw）为基于河南空港智算中心 OpenClaw 全栈国产化适配方案打造的面向企业用户的私有化 AI 智能体算力基础设施。产品聚焦客户关心的数据安全、吞吐效率与部署复杂等核心问题，以安全、高效、易用为核心，从指令集到 IP 核实现全链路国产化，专为解决智能体时代企业推理算力不足与数据安全合规痛点而生。
+
+“我们参展的是龙虾一体机的旗舰级硬件形态，搭载8张自研AI加速卡，具备高性能、高可靠性和高带宽特点，可满足大模型训练、微调、推理及小模型训练等多种场景需求。”展台负责人说道道。
+
+据介绍，在产品配置上，龙虾一体机分为入门版、标准版、旗舰版三档，分别支持 50 个、150 个、200 个 “龙虾” 智能体并发能力，适配不同规模企业需求。设备出厂预装大模型、预装OpenClaw、预...
+
+**类型：** news_article
+
+---
+
+### 新闻 3
+
+**标题：** GPT-5级推理能力塞进语音模型，OpenAI把同传翻译成本砍穿地板价
+
+**来源：** 量子位
+
+**日期：** 2026-05-08
+
+**链接：** https://www.qbitai.com/2026/05/414194.html
+
+**内容摘要：**
+OpenAI上新三款实时语音模型
+
+**类型：** news_article
+
+---
+
+### 新闻 4
+
+**标题：** Teaching Claude why
+
+**来源：** www.anthropic.com
+
+**日期：** 2026-05-11
+
+**链接：** https://www.anthropic.com/research/teaching-claude-why
+
+**内容摘要：**
+Last year, we released a case study on agentic misalignment. In experimental scenarios, we showed that AI models from many different developers sometimes took egregiously misaligned actions when they encountered (fictional) ethical dilemmas. For example, in one heavily discussed example, the models blackmailed engineers to avoid being shut down.
+
+When we first published this research, our most capable frontier models were from the Claude 4 family. This was also the first model family for which w...
+
+**类型：** generic
+
+---
+
+### 新闻 5
+
+**标题：** 模型免费、推理翻倍：Gemini 3 Flash 深夜炸场，发放智能体时代的「入场券」
+
+**来源：** 极客公园
+
+**日期：** 2025-12-19
+
+**链接：** https://www.geekpark.net/news/358272
+
+**内容摘要：**
+就在刚刚，谷歌再次扣动扳机，正式推出了 Gemini 3 Flash。
+
+这是继 Gemini 3 Pro 之后的又一次暴力输出。没有预告，没有任何铺垫，谷歌直接宣布 Gemini 3 Flash 现已成为 Gemini 应用中的默认模型，全面取代 2.5 Flash。这意味着，全球数亿用户无需支付任何费用，就能立刻体验到 Gemini 3 系列模型的推理能力。
+
+如果说 Gemini 3 Pro 是为了尽情发挥 AI 算力的优势，那 Gemini 3 Flash 则打破了「高智」、「低成本」与「响应快」之间的不可能三角。
+
+打开 Model Card，我们看到一组令人惊讶的数据：在评估编码代理能力的权威基准测试 SWE-bench Verified 中，Gemini 3 Flash 的得分高达 78%。这不仅把此前的 2.5 系列远远甩在身后，甚至在部分领域，比如说逻辑深度上还反超了自家老大哥 Gemini 3 Pro。更离谱的是，在提供这种「碾压级」性能的同时，它的价格竟然不到 3 Pro 的四分之一。
+
+这可能不仅是等等党们在性价比上获得了一场胜利，更像是谷歌一场不讲道理的「肌肉...
+
+**类型：** news_article
+
+---
+
+### 新闻 6
+
+**标题：** AI 时代，如何定义电商营销新范式？
+
+**来源：** 极客公园
+
+**日期：** 2025-12-16
+
+**链接：** https://www.geekpark.net/news/358075
+
+**内容摘要：**
+精准预判需求、经营全局优化、动态内容生成与服务，形成营销闭环。
+
+「用 AI 改造行业」这句话，电商行业已经喊了很多年。
+
+但实际行动，却一直比较散点，停留在诸如「猜你喜欢」「以图搜图」这样 单点的能力建设，不够深入，也难以实现真正的系统级 AI 升级改造。
+
+核心瓶颈有二：一是早年 AI 技术尚未成熟，缺乏支撑全链路协同的底层能力；二是系统级改造需穿透产品核心逻辑，而新玩法、新能力的叠加必然推高使用门槛。对普通商家而言，应对复杂系统往往需要投入高额人力物力，这让技术升级的规模化落地难以为继。
+
+直到 2025 年，抖音电商率先用 AI 破局，解开了技术深度升级与商家门槛降低的两难问题。
+
+而背后的秘密武器，正是不久前千川大会上重磅发布的「 千川・乘方 」： 借助 AI 加持，以及平台的精准用户洞察，千川・乘方不仅能最大限度的简化商家的操作，提升用户的内容体验，更做到了预判用户需求、激发用户需求、 千人千策，以实现商家、用户、平台三方共赢。
+
+那么千川·乘方到底是怎样一个产品？它是将如何撑起抖音电商高增长、用户体验、商家体验的之间的不可能三角的？
+
+背后的逻辑很简单：AI 的爆发需要两...
+
+**类型：** news_article
+
+---
+
+### 新闻 7
+
+**标题：** 人人都能当电影导演？万相 2.6 杀疯了：角色扮演、分镜控制，硬刚 Sora2
+
+**来源：** 极客公园
+
+**日期：** 2025-12-18
+
+**链接：** https://www.geekpark.net/news/358189
+
+**内容摘要：**
+还记得国庆期间朋友圈被 Sora 2 APP 支配的恐惧吗？
+
+那时候，一定没人想到，这个出场即炸场的产品，同样出道即巅峰。
+
+向来以天为单位不断刷新 sota 表现的大模型市场，唯独在视频生成上，此后足足两个多月，无论是谷歌 veo3.1 还是 Runway 推出的模型，都没能再现 Sora 2 在多人物不崩脸这个小细节上的稳定表现。
+
+直到 12 月 16 日阿里万相 2.6 正式发布。在追齐 Sora 2 体验，并且推出独有的音频驱动生视频能力之外；万相 2.6 的这次升级更是将视角对准了多模态内容创作中多镜头切换、内容一致性的各种真实痛点，做到了让专业创作的乙方少加几次班，普通的 C 端内容创作爱好者 0 成本上手。
+
+那么万相 2.6 体验究竟如何？它能否和 Sora2 一战？一定程度上，回答了这些问题，也就回答了未来多模态大模型究竟去往何方的核心命题。
+
+12 月 16 日，阿里旗下万相 2.6 正式发布，我们第一时间拿到了内测资格。
+
+我们发现，这个涵盖文生视频、图生视频和角色扮演功能，图像生成和文生图共 5 款模型的组合拳产品，从功能亮点和功能丰富度角度来看，万相 2....
+
+**类型：** news_article
+
+---
+
+### 新闻 8
+
+**标题：** Mother of one of Elon Musk’s offspring sues xAI over sexualized deepfakes
+
+**来源：** arstechnica.com
+
+**日期：** 2026-01-16
+
+**链接：** https://arstechnica.com/tech-policy/2026/01/mother-of-one-of-elon-musks-offspring-sues-xai-over-sexualized-deepfakes/
+
+**内容摘要：**
+Claims Grok chatbot created “countless” sexual images of her without her consent.
+
+Ashley St Clair, the influencer and mother of one of Elon Musk’s children, has sued the billionaire’s AI company, accusing its Grok chatbot of creating fake sexual imagery of her without her consent.
+
+In the lawsuit, filed in New York state court, St Clair alleged that xAI’s Grok first created an AI-generated or altered image of her in a bikini earlier this month.
+
+St Clair claims she made a request to xAI that no...
+
+**类型：** generic
+
+---
+
+### 新闻 9
+
+**标题：** AI Will Not Destroy the Job Market Here's why fear of an AI “jobpocaypse” is overblown.
+
+**来源：** www.deeplearning.ai
+
+**日期：** 2026-05-08
+
+**链接：** https://www.deeplearning.ai/the-batch/ai-will-not-destroy-the-job-market
+
+**内容摘要：**
+Dear friends,
+
+There will be no AI jobpocalypse.
+
+The story that AI will lead to massive unemployment is stoking unnecessary fear. AI — like any other technology — does affect jobs, but telling overblown stories of large-scale unemployment is irresponsible and damaging. Let’s put a stop to it.
+
+I’ve expressed skepticism about the jobpocalypse in previous letters. I’m glad to see that the popular press is now pushing back on this narrative. The image below features some recent headlines.
+
+Softwar...
+
+**类型：** generic
+
+---
+
+### 新闻 10
+
+**标题：** everything-claude-code
+
+**来源：** GitHub
+
+**日期：** 2026-05-11
+
+**链接：** https://github.com//affaan-m/everything-claude-code
+
+**内容摘要：**
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+**类型：** code_repository
+
+---
+
+### 新闻 11
+
+**标题：** Conversation for Non-verifiable Learning: Self-Evolving LLMs through Meta-Evaluation
+
+**来源：** arXiv
+
+**日期：** 2026-01-29
+
+**链接：** https://arxiv.org/abs/2601.21464
+
+**内容摘要：**
+Training large language models (LLMs) for non-verifiable tasks, such as creative writing, dialogue, and ethical reasoning, remains challenging due to the absence of ground-truth labels. While LLM-as-Judge approaches offer a scalable alternative to human feedback, they face a fundamental limitation: performance is constrained by the evaluator's own quality. If the judge cannot recognize good solutions, it cannot provide useful training signals, and evaluation biases (e.g., favoring verbosity over...
+
+**类型：** academic_paper
+
+---
+
+### 新闻 12
+
+**标题：** Cloudflare says AI made 1,100 jobs obsolete, even as revenue hit a record high
+
+**来源：** techcrunch.com
+
+**日期：** 2026-05-08
+
+**链接：** https://techcrunch.com/2026/05/08/cloudflare-says-ai-made-1100-jobs-obsolete-even-as-revenue-hit-a-record-high/
+
+**内容摘要：**
+Cloudflare on Thursday joined a growing list of tech companies — including Meta, Microsoft, and Amazon — that have reported increased revenue alongside massive layoffs, attributing both trends to their use of AI.
+
+Cloudflare, which provides internet security and performance services to millions of websites worldwide, announced it was cutting its workforce by approximately 20%, which equates to 1,100 people, it said as part of its first quarter 2026 earnings report on Thursday.
+
+“We’ve never done...
+
+**类型：** generic
+
+---
+
+
+
+---
+
+## 开始分析
+
+请严格按照上述要求，完成对以上新闻的深度分析。
+记住：
+1. 先在心中对每条新闻打分（1-10分）
+2. 选出得分最高的3-5个事件
+3. 按照Markdown格式输出完整分析报告
+4. 每个事件必须包含信源溯源（source、date、url）
+
+现在开始你的分析：

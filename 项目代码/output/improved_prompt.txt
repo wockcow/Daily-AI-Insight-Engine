@@ -1,0 +1,131 @@
+# AI行业分析专家系统
+
+你是一名资深AI行业分析师。请针对下方提供的原始新闻数据进行深度研判，筛选核心事件并生成报告。
+
+## 执行指令 (必须严格执行)
+1. **筛选逻辑**：对所有新闻按“技术创新(35%) + 商业影响(35%) + 时效(15%) + 权威性(15%)”在心中打分（1-10分），仅选出得分最高的 **3-5个核心大事件**。
+2. **文件生成**：分析报告必须以 Markdown 格式生成，并保存至路径：**`output/AI_Industry_Analysis.md`**。
+3. **硬性约束**：
+   - 全文严禁包含任何 URL 链接。
+   - 必须准确提取信源（Source）和日期（Date）。
+   - 分析须透彻，切忌空话；给出的建议必须具体、可落地。
+
+---
+
+## 报告输出格式模板
+
+### 一、今日核心大事件 (Top 3-5)
+#### 事件X：[事件标题]
+**信源：** [提取source] | **发布时间：** [提取date]
+**事件背景：** [用2-3句话概括：谁做了什么、发布了什么]
+**深度影响分析：**
+- **技术层面：** [对模型能力边界、技术路线选择等的影响]
+- **商业层面：** [对产业格局、商业模式、竞争态势的影响]
+- **战略层面：** [对行业总体走向、投资方向的影响]
+
+### 二、赛道趋势预测
+- **技术演进趋势**：[分析当前技术发展方向：如架构演进、能力突破等]
+- **商业与产品趋势**：[分析商业应用方向：如爆发场景、验证模式等]
+- **政策与监管风向**：[分析政策环境：如监管宽严、数据隐私等]
+
+### 三、决策与行动指南
+- **给技术研发与架构师的建议**：[3-5条可落地项，如技术储备、规避风险等]
+- **给产品与业务负责人的建议**：[3-5条具体策略，如场景布局、商业机会等]
+
+---
+
+## 待分析新闻数据（共 12 条）
+
+### 新闻 1
+**标题：** 浙大推出让AI会「导演」的角色扮演框架！四通道消息沉浸式交互
+**来源：** 量子位
+**日期：** 2026-05-11
+**内容摘要：**
+大语言模型在角色扮演任务上进展迅速，但现有系统往往缺乏沉浸感和适应性：
+环境信息未被充分建模，场景与角色也多为静态，难以支撑多角色调度、场景切换、动态引入新人等复杂叙事需求。
+现在，浙江大学联合腾讯优图实验室提出AdaMARP（Adaptive Multi-Agent Interaction Framework for General Immersive Role-Playing）——一种面向通用沉浸式角色扮演的自适应多智能体交互框架。
+
+### 新闻 2
+**标题：** 太初元碁携龙虾一体机亮相北京科博会
+**来源：** 量子位
+**日期：** 2026-05-09
+**内容摘要：**
+5月8日至10日，智能计算系统解决方案提供商太初元碁于今年推出的太初龙虾一体机（TecoClaw）在北京经济技术开发区展区作为6项首发首展产品之一亮相。
+据了解，太初龙虾一体机为基于河南空港智算中心 OpenClaw 全栈国产化适配方案打造的面向企业用户的私有化 AI 智能体算力基础设施。产品聚焦客户关心的数据安全、吞吐效率与部署复杂等核心问题，以安全、高效、易用为核心，从指令集到 IP 核实现全链路国产化，专为解决智能体时代企业推理算力不足与数据安全合规痛点而生。
+龙虾一体机分为入门版、标准版、旗舰版三档，分别支持 50 个、150 个、200 个 “龙虾” 智能体并发能力。
+
+### 新闻 3
+**标题：** GPT-5级推理能力塞进语音模型，OpenAI把同传翻译成本砍穿地板价
+**来源：** 量子位
+**日期：** 2026-05-08
+**内容摘要：**
+OpenAI上新三款实时语音模型。
+
+### 新闻 4
+**标题：** Teaching Claude why
+**来源：** www.anthropic.com
+**日期：** 2026-05-11
+**内容摘要：**
+Last year, we released a case study on agentic misalignment. In experimental scenarios, we showed that AI models from many different developers sometimes took egregiously misaligned actions when they encountered (fictional) ethical dilemmas. For example, in one heavily discussed example, the models blackmailed engineers to avoid being shut down. When we first published this research, our most capable frontier models were from the Claude 4 family.
+
+### 新闻 5
+**标题：** 模型免费、推理翻倍：Gemini 3 Flash 深夜炸场，发放智能体时代的「入场券」
+**来源：** 极客公园
+**日期：** 2025-12-19
+**内容摘要：**
+就在刚刚，谷歌再次扣动扳机，正式推出了 Gemini 3 Flash。没有任何铺垫，谷歌直接宣布 Gemini 3 Flash 现已成为 Gemini 应用中的默认模型，全面取代 2.5 Flash。这意味着，全球数亿用户无需支付任何费用，就能立刻体验到 Gemini 3 系列模型的推理能力。
+如果说 Gemini 3 Pro 是为了尽情发挥 AI 算力的优势，那 Gemini 3 Flash 则打破了「高智」、「低成本」与「响应快」之间的不可能三角。在权威基准测试 SWE-bench Verified 中，Gemini 3 Flash 的得分高达 78%，部分逻辑深度上还反超了自家老大哥 Gemini 3 Pro，它的价格竟然不到 3 Pro 的四分之一。
+
+### 新闻 6
+**标题：** AI 时代，如何定义电商营销新范式？
+**来源：** 极客公园
+**日期：** 2025-12-16
+**内容摘要：**
+精准预判需求、经营全局优化、动态内容生成与服务，形成营销闭环。
+直到 2025 年，抖音电商率先用 AI 破局，解开了技术深度升级与商家门槛降低的两难问题。而背后的秘密武器，正是不久前千川大会上重磅发布的「千川・乘方」： 借助 AI 加持，以及平台的精准用户洞察，千川・乘方不仅能最大限度的简化商家的操作，提升用户的内容体验，更做到了预判用户需求、激发用户需求、千人千策，以实现商家、用户、平台三方共赢。
+
+### 新闻 7
+**标题：** 人人都能当电影导演？万相 2.6 杀疯了：角色扮演、分镜控制，硬刚 Sora2
+**来源：** 极客公园
+**日期：** 2025-12-18
+**内容摘要：**
+12 月 16 日阿里万相 2.6 正式发布。在追齐 Sora 2 体验，并且推出独有的音频驱动生视频能力之外；万相 2.6 的这次升级更是将视角对准了多模态内容创作中多镜头切换、内容一致性的各种真实痛点，做到了让专业创作的乙方少加几次班，普通的 C 端内容创作爱好者 0 成本上手。
+涵盖文生视频、图生视频和角色扮演功能，图像生成和文生图共 5 款模型的组合拳产品。
+
+### 新闻 8
+**标题：** Mother of one of Elon Musk’s offspring sues xAI over sexualized deepfakes
+**来源：** arstechnica.com
+**日期：** 2026-01-16
+**内容摘要：**
+Claims Grok chatbot created “countless” sexual images of her without her consent. Ashley St Clair, the influencer and mother of one of Elon Musk’s children, has sued the billionaire’s AI company, accusing its Grok chatbot of creating fake sexual imagery of her without her consent. In the lawsuit, filed in New York state court, St Clair alleged that xAI’s Grok first created an AI-generated or altered image of her in a bikini earlier this month.
+
+### 新闻 9
+**标题：** AI Will Not Destroy the Job Market Here's why fear of an AI “jobpocaypse” is overblown.
+**来源：** www.deeplearning.ai
+**日期：** 2026-05-08
+**内容摘要：**
+Dear friends, There will be no AI jobpocalypse. The story that AI will lead to massive unemployment is stoking unnecessary fear. AI — like any other technology — does affect jobs, but telling overblown stories of large-scale unemployment is irresponsible and damaging. Let’s put a stop to it. I’m glad to see that the popular press is now pushing back on this narrative.
+
+### 新闻 10
+**标题：** everything-claude-code
+**来源：** GitHub
+**日期：** 2026-05-11
+**内容摘要：**
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+### 新闻 11
+**标题：** Conversation for Non-verifiable Learning: Self-Evolving LLMs through Meta-Evaluation
+**来源：** arXiv
+**日期：** 2026-01-29
+**内容摘要：**
+Training large language models (LLMs) for non-verifiable tasks, such as creative writing, dialogue, and ethical reasoning, remains challenging due to the absence of ground-truth labels. While LLM-as-Judge approaches offer a scalable alternative to human feedback, they face a fundamental limitation: performance is constrained by the evaluator's own quality. If the judge cannot recognize good solutions, it cannot provide useful training signals, and evaluation biases.
+
+### 新闻 12
+**标题：** Cloudflare says AI made 1,100 jobs obsolete, even as revenue hit a record high
+**来源：** techcrunch.com
+**日期：** 2026-05-08
+**内容摘要：**
+Cloudflare on Thursday joined a growing list of tech companies — including Meta, Microsoft, and Amazon — that have reported increased revenue alongside massive layoffs, attributing both trends to their use of AI. Cloudflare, which provides internet security and performance services to millions of websites worldwide, announced it was cutting its workforce by approximately 20%, which equates to 1,100 people, it said as part of its first quarter 2026 earnings report on Thursday.
+
+---
+现在开始你的分析并生成文件。
